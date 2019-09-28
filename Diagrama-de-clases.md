@@ -1,1 +1,1 @@
-![](https://github.com/Esteban131197/1er_Proyecto_D1/blob/master/Diagrama%20en%20blanco.pdf)
+![](https://github.com/Esteban131197/1er_Proyecto_D1/blob/master/algo.PNG)
