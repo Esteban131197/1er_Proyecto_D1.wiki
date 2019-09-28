@@ -22,6 +22,6 @@ https://www.youtube.com/watch?v=RcIsb9iFKH8
 
 https://aprenderaprogramar.com/index.php?option=com_content&view=article&id=639:static-final-en-java-palabras-clave-variables-de-clase-o-campos-estaticos-y-constantes-ejemplos-cu00673b&catid=68&Itemid=188
 
-
+https://stackoverflow.com/questions/4801386/how-do-i-add-an-image-to-a-jbutton
 
 
